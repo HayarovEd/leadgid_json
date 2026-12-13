@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "otp_6626",
+      "bankName": "ОТП Банк",
+      "title": "Дебетовая ОТП Карта",
+      "badge": "Кэшбэк до 3 000 ₽ в месяц",
+      "logoUrl": "https://example.com",
+      "conditions": [
+        "Бесплатное обслуживание навсегда",
+        "Бесплатная доставка курьером",
+        "Совершите любую покупку от 100 ₽ в течение 30 дней"
+      ],
+      "targetUrl": "https://otpbank.ru",
+      "advertiserInfo": "АО «ОТП Банк», ген. лицензия ЦБ РФ № 2766",
+      "erid": null
+    },
+    {
+      "id": "otp_6525",
+      "bankName": "ОТП Банк",
+      "title": "Дебетовая карта ОТП Premium",
+      "badge": "Повышенный кэшбэк и процент на остаток",
+      "logoUrl": "https://example.com",
+      "conditions": [
+        "Бесплатная доставка курьером",
+        "Доступны международные переводы",
+        "Совершите 2 покупки от 500 ₽ каждая за 30 дней"
+      ],
+      "targetUrl": "https://otpbank.ru",
+      "advertiserInfo": "АО «ОТП Банк», ген. лицензия ЦБ РФ № 2766",
+      "erid": null
+    },
+    {
+      "id": "vtb_7040",
+      "bankName": "ВТБ",
+      "title": "Дебетовая Киберкарта ВТБ",
+      "badge": "Кэшбэк рублями в популярных категориях",
+      "logoUrl": "https://example.com",
+      "conditions": [
+        "Выпуск и обслуживание — 0 ₽",
+        "Оплатите любую покупку от 500 ₽ в магазине или онлайн"
+      ],
+      "targetUrl": "https://vtb.ru",
+      "advertiserInfo": "Банк ВТБ (ПАО), ген. лицензия ЦБ РФ № 1000",
+      "erid": null
+    }
+  ],
+  "promocodes": [
+    {
+      "id": "promo_market_1",
+      "storeName": "Яндекс Маркет",
+      "title": "Скидка 500 ₽ на первый заказ",
+      "discountBadge": "-500 ₽",
+      "logoUrl": "https://example.com",
+      "code": "START500",
+      "description": "Действует при заказе от 2 500 ₽ в приложении или на сайте для новых покупателей.",
+      "targetUrl": "https://yandex.ru",
+      "advertiserInfo": "ООО «Яндекс Маркет», ИНН 9704254424",
+      "erid": null
+    },
+    {
+      "id": "promo_food_1",
+      "storeName": "Купер (СберМаркет)",
+      "title": "Скидка 30% на доставку продуктов",
+      "discountBadge": "-30%",
+      "logoUrl": "https://example.com",
+      "code": "EDA30",
+      "description": "Скидка на первый заказ из любого супермаркета от 1 500 ₽.",
+      "targetUrl": "https://kuper.ru",
+      "advertiserInfo": "ООО «Инстамарт Сервис», ИНН 9705118142",
+      "erid": null
+    }
+  ]
+}
